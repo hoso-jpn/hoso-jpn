@@ -39,9 +39,9 @@ Reproducible analysis of public crop genomic datasets, including WGS-to-variant 
 
 | Repository | Description | Status |
 |---|---|---|
-| [adzuki-snp-pipeline](https://github.com/hoso-jpn/adzuki-snp-pipeline) | Reproducible FASTQ-to-cohort-VCF pipeline for adzuki bean with auditable variant processing and GS-panel outputs | Public / active |
-| [adzuki-gwas-analysis](https://github.com/hoso-jpn/adzuki-gwas-analysis) | Re-analysis and reproducible delivery of public GWAS results for adzuki bean water permeability | Public |
-| [genomic-prediction-resnet-hybrid](https://github.com/hoso-jpn/genomic-prediction-resnet-hybrid) | ResNet + linear hybrid experiments for genomic prediction | Public |
+| [crop-variant-pipeline](https://github.com/hoso-jpn/crop-variant-pipeline) | Reproducible FASTQ-to-cohort-VCF variant calling and GS-panel pipeline for diploid crops, validated on adzuki bean public data | Public / active |
+| [crop-gwas-evidence](https://github.com/hoso-jpn/crop-gwas-evidence) | GWAS evidence and marker evaluation for diploid crops | Public |
+| [crop-genomic-selection](https://github.com/hoso-jpn/crop-genomic-selection) | ResNet + linear hybrid experiments for genomic prediction | Public |
 
 These repositories demonstrate reproducible crop-genomics engineering on public data.
 
