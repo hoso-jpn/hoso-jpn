@@ -4,6 +4,14 @@
 
 I am a software/AI engineer specializing in **secure, offline-first AI infrastructure** and a researcher building a long-term portfolio around **agricultural AI**. My work bridges the gap between high-security, constraint-heavy AI environments (closed networks, on-premise) and field-oriented agricultural technology.
 
+| | |
+|---|---|
+| **Work** | Secure, offline-first AI infrastructure for environments with strict security and network constraints — [details](#-professional-engineering-robust-ai-infrastructure) |
+| **R&D** | Florigen AI, a long-term research and engineering initiative for offline-first agricultural AI *(in development)* — [details](#-rd-portfolio-florigen-ai-in-development) |
+| **Public repos** | [crop-variant-pipeline](https://github.com/hoso-jpn/crop-variant-pipeline) · [crop-gwas-evidence](https://github.com/hoso-jpn/crop-gwas-evidence) · [crop-genomic-selection](https://github.com/hoso-jpn/crop-genomic-selection) |
+| **Background** | Plant genetics and molecular breeding research in Hokkaido, Japan |
+| **Links** | [GitHub](https://github.com/hoso-jpn) · [ResearchMap](https://researchmap.jp/hosokawa-yusuke) · [LAPRAS](https://lapras.com/public/CEV7BBV) · [Blog](https://blog.florigen.ai/) |
+
 ---
 
 ## 🏢 Professional Engineering: Robust AI Infrastructure
@@ -23,16 +31,6 @@ Currently at an AI engineering company, I specialize in delivering robust AI sys
 
 > Building agricultural infrastructure that works while the farmer sleeps.
 
-### Private Product Development
-
-Audit-oriented workflows for checking whether genotype, phenotype, sample metadata, and reference information are consistent enough to support downstream analysis without silently repairing ambiguous data.
-
-| Project | Description | Status |
-|---|---|---|
-| Breeding Genomics Readiness Audit | Offline-first assessment workflow for evaluating whether breeding-genomics data is ready for downstream analysis | Pre-alpha / Private |
-
-Product-specific decision logic, calibration, delivery workflows, and customer-sensitive assets are developed privately.
-
 ### Public Research & Engineering
 
 Reproducible analysis of public crop genomic datasets, including WGS-to-variant pipelines, GWAS re-analysis, and genomic prediction experiments.
@@ -45,7 +43,21 @@ Reproducible analysis of public crop genomic datasets, including WGS-to-variant 
 
 These repositories demonstrate reproducible crop-genomics engineering on public data.
 
-### Long-term Direction: Agricultural Physical AI
+<details>
+<summary><b>Private Product Development</b></summary>
+
+Audit-oriented workflows for checking whether genotype, phenotype, sample metadata, and reference information are consistent enough to support downstream analysis without silently repairing ambiguous data.
+
+| Project | Description | Status |
+|---|---|---|
+| Breeding Genomics Readiness Audit | Offline-first assessment workflow for evaluating whether breeding-genomics data is ready for downstream analysis | Pre-alpha / Private |
+
+Product-specific decision logic, calibration, delivery workflows, and customer-sensitive assets are developed privately.
+
+</details>
+
+<details>
+<summary><b>Long-term Direction: Agricultural Physical AI</b></summary>
 
 Field robotics, ROS2 / Nav2-based autonomous navigation, LiDAR/camera sensor fusion, and edge AI deployment for offline agricultural environments (e.g., autonomous weeding robots).
 
@@ -55,6 +67,8 @@ Field robotics, ROS2 / Nav2-based autonomous navigation, LiDAR/camera sensor fus
 | YOLO-based crop and weed perception | In development |
 | Edge AI on embedded hardware | Planned |
 | Field robotics for adzuki bean weeding | Planned |
+
+</details>
 
 ---
 
@@ -68,6 +82,9 @@ Field robotics, ROS2 / Nav2-based autonomous navigation, LiDAR/camera sensor fus
 ---
 
 ## 🔐 Open Science & IP Policy
+
+<details>
+<summary>What is open and what is closed / controlled</summary>
 
 **Open**
 
@@ -83,6 +100,8 @@ Field robotics, ROS2 / Nav2-based autonomous navigation, LiDAR/camera sensor fus
 - Production calibration
 - Customer-specific adapters
 - Commercial delivery workflows
+
+</details>
 
 ---
 
@@ -102,15 +121,10 @@ Python · TypeScript · Docker / GPU Containers · CI/CD · RAG Architecture
 
 ---
 
-## 📖 Background & Links
+## 📖 Background
 
 - Plant genetics and molecular breeding research in Hokkaido, Japan (SNP calling, GWAS, flowering-time genetics for adzuki bean and soybean).
 - Translating biological domain knowledge and rigorous QA practices into robust AI engineering.
-
-- **GitHub:** [https://github.com/hoso-jpn](https://github.com/hoso-jpn)
-- **ResearchMap:** [https://researchmap.jp/hosokawa-yusuke](https://researchmap.jp/hosokawa-yusuke)
-- **LAPRAS:** [https://lapras.com/public/CEV7BBV](https://lapras.com/public/CEV7BBV)
-- **Blog:** [https://blog.florigen.ai/](https://blog.florigen.ai/)
 
 ---
 
